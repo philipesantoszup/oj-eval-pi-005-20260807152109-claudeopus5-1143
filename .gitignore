@@ -1,0 +1,5 @@
+# build artifacts
+conv
+*.o
+temp.rgb
+temp.rgba
